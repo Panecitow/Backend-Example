@@ -1,3 +1,6 @@
+
+require('dotenv').config();
+
 const express = require('express');
 const logger = require('morgan');
 const http = require('http'); // Tipo de servidor web
